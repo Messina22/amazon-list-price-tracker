@@ -24,20 +24,10 @@
     "asin": "B0FR517Z7K",
     "item_id": "II6X319U1J76H",
     "title": "Normcore 58mm to 49mm Step-Down Portafilter Basket Kit \u2013 Tapered Interior, 0.28mm Holes \u2013 Fits 58 mm Bottomless Portafilters \u2013 Includes 49mm Dosing Funnel, 0.8mm Puck Screen, 200 Papers",
-    "price": 39.99,
-    "currency": "USD",
-    "available": true,
+    "price": null,
+    "currency": null,
+    "available": false,
     "url": "https://www.amazon.com/dp/B0FR517Z7K/"
-  },
-  {
-    "key": "B0HFJ8R1WV",
-    "asin": "B0HFJ8R1WV",
-    "item_id": "I3QAAN23FRZ6HS",
-    "title": "Nylon Sport Band Compatible with Google Fitbit Air | Hook & Loop Adjustable Bands Only for Fit Bit Air, Breathable Replacement Straps for Men Women",
-    "price": 15.19,
-    "currency": "USD",
-    "available": true,
-    "url": "https://www.amazon.com/dp/B0HFJ8R1WV/"
   },
   {
     "key": "B0FQV64SVK",
@@ -124,7 +114,7 @@
     "asin": "B0GSGS2TVH",
     "item_id": "ITF3Q4MMMA67Z",
     "title": "Camp Snap Pro 16MP Screen-Free Digital Camera, Xenon Flash, 4 Customizable Filters, 4GB Memory Card, USB-C Rechargeable Battery, Compact and Durable",
-    "price": 114.0,
+    "price": 117.0,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0GSGS2TVH/"

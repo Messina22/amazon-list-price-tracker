@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T12:00:14Z",
+  "generatedAt": "2026-11-29T12:13:50Z",
   "listUrl": "https://www.amazon.com/hz/wishlist/ls/JLOTK8JNGCCL",
-  "lastDate": "2026-11-28",
+  "lastDate": "2026-11-29",
   "itemCount": 59,
-  "availableCount": 56,
+  "availableCount": 55,
   "items": [
     {
       "key": "B0FH2WPGQC",
@@ -16,11 +16,16 @@
       "firstPrice": 39.99,
       "minPrice": 39.99,
       "maxPrice": 39.99,
-      "change": null,
-      "changePct": null,
+      "change": 0.0,
+      "changePct": 0.0,
       "history": [
         {
           "date": "2026-11-28",
+          "price": 39.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 39.99,
           "available": true
         }
@@ -37,11 +42,16 @@
       "firstPrice": 55.99,
       "minPrice": 55.99,
       "maxPrice": 55.99,
-      "change": null,
-      "changePct": null,
+      "change": 0.0,
+      "changePct": 0.0,
       "history": [
         {
           "date": "2026-11-28",
+          "price": 55.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 55.99,
           "available": true
         }
@@ -53,7 +63,7 @@
       "title": "Normcore 58mm to 49mm Step-Down Portafilter Basket Kit \u2013 Tapered Interior, 0.28mm Holes \u2013 Fits 58 mm Bottomless Portafilters \u2013 Includes 49mm Dosing Funnel, 0.8mm Puck Screen, 200 Papers",
       "url": "https://www.amazon.com/dp/B0FR517Z7K/",
       "currency": "USD",
-      "available": true,
+      "available": false,
       "currentPrice": 39.99,
       "firstPrice": 39.99,
       "minPrice": 39.99,
@@ -65,27 +75,11 @@
           "date": "2026-11-28",
           "price": 39.99,
           "available": true
-        }
-      ]
-    },
-    {
-      "key": "B0HFJ8R1WV",
-      "asin": "B0HFJ8R1WV",
-      "title": "Nylon Sport Band Compatible with Google Fitbit Air | Hook & Loop Adjustable Bands Only for Fit Bit Air, Breathable Replacement Straps for Men Women",
-      "url": "https://www.amazon.com/dp/B0HFJ8R1WV/",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 15.19,
-      "firstPrice": 15.19,
-      "minPrice": 15.19,
-      "maxPrice": 15.19,
-      "change": null,
-      "changePct": null,
-      "history": [
+        },
         {
-          "date": "2026-11-28",
-          "price": 15.19,
-          "available": true
+          "date": "2026-11-29",
+          "price": null,
+          "available": false
         }
       ]
     },
@@ -120,6 +114,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 11.99,
           "available": true
         }
@@ -158,6 +157,11 @@
           "date": "2026-11-28",
           "price": 319.95,
           "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 319.95,
+          "available": true
         }
       ]
     },
@@ -192,6 +196,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 68.0,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 68.0,
           "available": true
         }
@@ -238,6 +247,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 89.99,
           "available": true
         }
@@ -289,6 +303,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 26.99,
           "available": true
         }
@@ -372,6 +391,11 @@
           "date": "2026-11-28",
           "price": 8.99,
           "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 8.99,
+          "available": true
         }
       ]
     },
@@ -451,6 +475,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 55.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 55.99,
           "available": true
         }
@@ -629,6 +658,11 @@
           "date": "2026-11-28",
           "price": 25.0,
           "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 25.0,
+          "available": true
         }
       ]
     },
@@ -639,12 +673,12 @@
       "url": "https://www.amazon.com/dp/B0GSGS2TVH/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 114.0,
+      "currentPrice": 117.0,
       "firstPrice": 111.74,
       "minPrice": 97.0,
       "maxPrice": 120.99,
-      "change": 2.26,
-      "changePct": 2.02,
+      "change": 5.26,
+      "changePct": 4.71,
       "history": [
         {
           "date": "2026-10-08",
@@ -899,6 +933,11 @@
         {
           "date": "2026-11-28",
           "price": 114.0,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 117.0,
           "available": true
         }
       ]
@@ -1264,6 +1303,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 527.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 527.99,
           "available": true
         }
@@ -1650,6 +1694,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 18.0,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 18.0,
           "available": true
         }
@@ -2076,6 +2125,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 12.02,
           "available": true
         }
@@ -2532,6 +2586,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 30.33,
           "available": true
         }
@@ -2995,6 +3054,11 @@
           "date": "2026-11-28",
           "price": 29.36,
           "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 29.36,
+          "available": true
         }
       ]
     },
@@ -3454,6 +3518,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 37.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 37.05,
           "available": true
         }
@@ -3917,6 +3986,11 @@
           "date": "2026-11-28",
           "price": 31.99,
           "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 31.99,
+          "available": true
         }
       ]
     },
@@ -4376,6 +4450,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 37.4,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 37.4,
           "available": true
         }
@@ -4839,6 +4918,11 @@
           "date": "2026-11-28",
           "price": 125.8,
           "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 125.8,
+          "available": true
         }
       ]
     },
@@ -5298,6 +5382,11 @@
         },
         {
           "date": "2026-11-28",
+          "price": 59.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
           "price": 59.99,
           "available": true
         }
@@ -14100,6 +14189,27 @@
         {
           "date": "2026-10-21",
           "price": 59.99,
+          "available": true
+        }
+      ]
+    },
+    {
+      "key": "B0HFJ8R1WV",
+      "asin": "B0HFJ8R1WV",
+      "title": "Nylon Sport Band Compatible with Google Fitbit Air | Hook & Loop Adjustable Bands Only for Fit Bit Air, Breathable Replacement Straps for Men Women",
+      "url": "",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 15.19,
+      "firstPrice": 15.19,
+      "minPrice": 15.19,
+      "maxPrice": 15.19,
+      "change": null,
+      "changePct": null,
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 15.19,
           "available": true
         }
       ]
