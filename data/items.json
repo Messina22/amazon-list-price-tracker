@@ -4,7 +4,7 @@
     "asin": "B0FH2WPGQC",
     "item_id": "I1AAC9WBU8SO6B",
     "title": "Normcore 49mm Coffee Tamper V4.1 Mini, Spring-Loaded with Click Feedback, Compatible with Rok Espresso Makers, Olympia Cremina, La Pavoni lever machines",
-    "price": 39.99,
+    "price": 49.99,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0FH2WPGQC/"
@@ -14,7 +14,7 @@
     "asin": "B0FVDTNTF8",
     "item_id": "I179XL6GZVMFQ8",
     "title": "Normcore 58mm to 49mm Step-Down Portafilter Basket Kit, CNC-machined From a Solid Block of 304 Stainless Steel, 0.18mm Holes, Includes Dosing Funnel, 49mm Puck Screen, 200 Papers Filter",
-    "price": 55.99,
+    "price": 69.99,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0FVDTNTF8/"
@@ -44,8 +44,8 @@
     "asin": "B0D8HVBVS6",
     "item_id": "I26EHH2MSKBBYL",
     "title": "Fellow Aiden Precision Smart Drip Coffee Maker, 1-10 Cup, Thermal Carafe | Programmable, Cold Brew Preset, App-Enabled Scheduling, Custom Brew Profiles, Bloom Cycle, for Home Brewing & Cold Brew",
-    "price": 319.95,
-    "currency": "USD",
+    "price": 399.95,
+    "currency": null,
     "available": true,
     "url": "https://www.amazon.com/dp/B0D8HVBVS6/"
   },
@@ -54,7 +54,7 @@
     "asin": "B0819SY8VP",
     "item_id": "I2RYMFMNURQHKM",
     "title": "BWT AQUAlizer Baselight 2.6L Water Filter Jug with 2 Magnesium Filters",
-    "price": 75.04,
+    "price": 75.0,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0819SY8VP/"
@@ -94,7 +94,7 @@
     "asin": "B0GY5Z9K45",
     "item_id": "I204F8PO6L4U6X",
     "title": "Normcore 58mm Lay-Flat Bottomless Portafilter for Gaggia | 180\u00b0 Lay-Flat Design, Carbon Fiber Handle, Bottomless Extraction View, Open-Sided Head, Fits Gaggia 58mm Machines",
-    "price": 55.99,
+    "price": 69.99,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0GY5Z9K45/"
@@ -114,7 +114,7 @@
     "asin": "B0GSGS2TVH",
     "item_id": "ITF3Q4MMMA67Z",
     "title": "Camp Snap Pro 16MP Screen-Free Digital Camera, Xenon Flash, 4 Customizable Filters, 4GB Memory Card, USB-C Rechargeable Battery, Compact and Durable",
-    "price": 113.99,
+    "price": 115.0,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0GSGS2TVH/"
@@ -124,7 +124,7 @@
     "asin": "B0GTZC19FX",
     "item_id": "I1LMPCI7NGUJAM",
     "title": "UGREEN NAS DXP4800 GT 4-Bay for Media Sever, Stream, Creators &Office Teams | Smart Home Data Hub, Direct NAS Editing & Dual 10GbE Transfers, Ryzen R2514, 8GB DDR4, 2x 10GbE, 2x M.2 NVMe Slots, Diskless",
-    "price": 527.99,
+    "price": 659.99,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0GTZC19FX/"
@@ -164,7 +164,7 @@
     "asin": "B0DWT9J5L3",
     "item_id": "IU0Z3O3TRLWKG",
     "title": "Toy Battle Board Game | Tactical Tile Placement and Troop Strategy Game with 8 Unique Terrains, Fun for Kids & Adults, Ages 8+, 2 Players, 15 Mins",
-    "price": 29.36,
+    "price": 32.99,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0DWT9J5L3/"
@@ -194,7 +194,7 @@
     "asin": "B0DPR9LBJC",
     "item_id": "I3MW6G9YTMMTX8",
     "title": "Votivo White Tea & Bergamot 10 oz Signature Candle | Soy Wax Blend | Luxury Glass Jar & Box | Home Decor |Gifts | Highly Scented",
-    "price": 37.4,
+    "price": 44.0,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0DPR9LBJC/"
@@ -204,7 +204,7 @@
     "asin": "B07BL7JXHV",
     "item_id": "I10ABVCUFJXPGO",
     "title": "Travelpro Maxlite 5 Softside Carry-On Luggage Spinner, Black, 21-Inch | Expandable With 4 Wheels, Lightweight & Versatile Travel Design, Men & Women",
-    "price": 125.8,
+    "price": 148.0,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B07BL7JXHV/"
@@ -214,7 +214,7 @@
     "asin": "B08F65MX4L",
     "item_id": "IRYBV735I6FQY",
     "title": "Asmodee 7 Wonders Board Game (New Edition) - Lead Your Civilization to Prosperity, Strategy Game for Kids and Adults, Ages 10+, 3-7 Players, 30 Minute Playtime",
-    "price": 51.23,
+    "price": 59.99,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B08F65MX4L/"
