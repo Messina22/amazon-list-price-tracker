@@ -55,7 +55,7 @@
     "item_id": "I2RYMFMNURQHKM",
     "title": "BWT AQUAlizer Baselight 2.6L Water Filter Jug with 2 Magnesium Filters",
     "price": 75.0,
-    "currency": "USD",
+    "currency": null,
     "available": true,
     "url": "https://www.amazon.com/dp/B0819SY8VP/"
   },
@@ -114,7 +114,7 @@
     "asin": "B0GSGS2TVH",
     "item_id": "ITF3Q4MMMA67Z",
     "title": "Camp Snap Pro 16MP Screen-Free Digital Camera, Xenon Flash, 4 Customizable Filters, 4GB Memory Card, USB-C Rechargeable Battery, Compact and Durable",
-    "price": 115.0,
+    "price": 112.99,
     "currency": "USD",
     "available": true,
     "url": "https://www.amazon.com/dp/B0GSGS2TVH/"
@@ -155,7 +155,7 @@
     "item_id": "I3CMIU8LX4AAL4",
     "title": "8Bitdo FlipPad Mobile Gaming Controller for iPhone and Android, G Classic | Flip-Style, USB-C Plug and Play, Vertical Mobile Gaming, Pocket-Ready and Case-Friendly, Tactile D-pad and ABXY controls",
     "price": 30.33,
-    "currency": "USD",
+    "currency": null,
     "available": true,
     "url": "https://www.amazon.com/dp/B0H6B2D9G6/"
   },
