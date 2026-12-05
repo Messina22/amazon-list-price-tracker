@@ -1,163 +1,10 @@
 {
-  "generatedAt": "2026-12-04T04:35:34Z",
+  "generatedAt": "2026-12-05T12:17:03Z",
   "listUrl": "https://www.amazon.com/hz/wishlist/ls/JLOTK8JNGCCL",
-  "lastDate": "2026-12-04",
+  "lastDate": "2026-12-05",
   "itemCount": 59,
   "availableCount": 55,
   "items": [
-    {
-      "key": "B0FH2WPGQC",
-      "asin": "B0FH2WPGQC",
-      "title": "Normcore 49mm Coffee Tamper V4.1 Mini, Spring-Loaded with Click Feedback, Compatible with Rok Espresso Makers, Olympia Cremina, La Pavoni lever machines",
-      "url": "https://www.amazon.com/dp/B0FH2WPGQC/",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 49.99,
-      "firstPrice": 39.99,
-      "minPrice": 39.99,
-      "maxPrice": 49.99,
-      "change": 10.0,
-      "changePct": 25.01,
-      "history": [
-        {
-          "date": "2026-11-28",
-          "price": 39.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 39.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 39.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 39.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 49.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 49.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 49.99,
-          "available": true
-        }
-      ]
-    },
-    {
-      "key": "B0FVDTNTF8",
-      "asin": "B0FVDTNTF8",
-      "title": "Normcore 58mm to 49mm Step-Down Portafilter Basket Kit, CNC-machined From a Solid Block of 304 Stainless Steel, 0.18mm Holes, Includes Dosing Funnel, 49mm Puck Screen, 200 Papers Filter",
-      "url": "https://www.amazon.com/dp/B0FVDTNTF8/",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 69.99,
-      "firstPrice": 55.99,
-      "minPrice": 55.99,
-      "maxPrice": 69.99,
-      "change": 14.0,
-      "changePct": 25.0,
-      "history": [
-        {
-          "date": "2026-11-28",
-          "price": 55.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 55.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 55.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 55.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 69.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 69.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 69.99,
-          "available": true
-        }
-      ]
-    },
-    {
-      "key": "B0FR517Z7K",
-      "asin": "B0FR517Z7K",
-      "title": "Normcore 58mm to 49mm Step-Down Portafilter Basket Kit \u2013 Tapered Interior, 0.28mm Holes \u2013 Fits 58 mm Bottomless Portafilters \u2013 Includes 49mm Dosing Funnel, 0.8mm Puck Screen, 200 Papers",
-      "url": "https://www.amazon.com/dp/B0FR517Z7K/",
-      "currency": "USD",
-      "available": false,
-      "currentPrice": 39.99,
-      "firstPrice": 39.99,
-      "minPrice": 39.99,
-      "maxPrice": 39.99,
-      "change": null,
-      "changePct": null,
-      "history": [
-        {
-          "date": "2026-11-28",
-          "price": 39.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": null,
-          "available": false
-        },
-        {
-          "date": "2026-11-30",
-          "price": null,
-          "available": false
-        },
-        {
-          "date": "2026-12-01",
-          "price": null,
-          "available": false
-        },
-        {
-          "date": "2026-12-02",
-          "price": null,
-          "available": false
-        },
-        {
-          "date": "2026-12-03",
-          "price": null,
-          "available": false
-        },
-        {
-          "date": "2026-12-04",
-          "price": null,
-          "available": false
-        }
-      ]
-    },
     {
       "key": "B0FQV64SVK",
       "asin": "B0FQV64SVK",
@@ -219,6 +66,11 @@
         },
         {
           "date": "2026-12-04",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
           "price": 11.99,
           "available": true
         }
@@ -287,6 +139,11 @@
           "date": "2026-12-04",
           "price": 399.95,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 399.95,
+          "available": true
         }
       ]
     },
@@ -353,6 +210,11 @@
           "date": "2026-12-04",
           "price": 74.96,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 74.96,
+          "available": true
         }
       ]
     },
@@ -363,12 +225,12 @@
       "url": "https://www.amazon.com/dp/B074KHPS7F/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 89.99,
+      "currentPrice": 111.89,
       "firstPrice": 89.99,
       "minPrice": 89.99,
-      "maxPrice": 89.99,
-      "change": 0.0,
-      "changePct": 0.0,
+      "maxPrice": 111.89,
+      "change": 21.9,
+      "changePct": 24.34,
       "history": [
         {
           "date": "2026-11-23",
@@ -428,6 +290,11 @@
         {
           "date": "2026-12-04",
           "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 111.89,
           "available": true
         }
       ]
@@ -510,6 +377,11 @@
           "date": "2026-12-04",
           "price": 26.99,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 26.99,
+          "available": true
         }
       ]
     },
@@ -520,12 +392,12 @@
       "url": "https://www.amazon.com/dp/B0F8NRNNCH/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 8.99,
+      "currentPrice": 9.49,
       "firstPrice": 8.99,
       "minPrice": 8.99,
-      "maxPrice": 8.99,
-      "change": 0.0,
-      "changePct": 0.0,
+      "maxPrice": 9.49,
+      "change": 0.5,
+      "changePct": 5.56,
       "history": [
         {
           "date": "2026-11-16",
@@ -620,6 +492,11 @@
         {
           "date": "2026-12-04",
           "price": 8.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 9.49,
           "available": true
         }
       ]
@@ -732,6 +609,11 @@
           "date": "2026-12-04",
           "price": 69.99,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 69.99,
+          "available": true
         }
       ]
     },
@@ -742,12 +624,12 @@
       "url": "https://www.amazon.com/dp/B09T4YFRJR/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 25.11,
+      "currentPrice": 25.14,
       "firstPrice": 25.91,
       "minPrice": 25.0,
       "maxPrice": 25.91,
-      "change": -0.8,
-      "changePct": -3.09,
+      "change": -0.77,
+      "changePct": -2.97,
       "history": [
         {
           "date": "2026-10-28",
@@ -938,6 +820,11 @@
           "date": "2026-12-04",
           "price": 25.11,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 25.14,
+          "available": true
         }
       ]
     },
@@ -948,12 +835,12 @@
       "url": "https://www.amazon.com/dp/B0GSGS2TVH/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 109.0,
+      "currentPrice": 106.2,
       "firstPrice": 111.74,
       "minPrice": 97.0,
       "maxPrice": 120.99,
-      "change": -2.74,
-      "changePct": -2.45,
+      "change": -5.54,
+      "changePct": -4.96,
       "history": [
         {
           "date": "2026-10-08",
@@ -1238,6 +1125,11 @@
         {
           "date": "2026-12-04",
           "price": 109.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 106.2,
           "available": true
         }
       ]
@@ -1633,6 +1525,11 @@
         },
         {
           "date": "2026-12-04",
+          "price": 659.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
           "price": 659.99,
           "available": true
         }
@@ -2051,6 +1948,11 @@
           "date": "2026-12-04",
           "price": 18.0,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 18.0,
+          "available": true
         }
       ]
     },
@@ -2061,12 +1963,12 @@
       "url": "https://www.amazon.com/dp/B001RBTSMM/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 12.02,
+      "currentPrice": 12.65,
       "firstPrice": 11.54,
       "minPrice": 11.54,
       "maxPrice": 12.83,
-      "change": 0.48,
-      "changePct": 4.16,
+      "change": 1.11,
+      "changePct": 9.62,
       "history": [
         {
           "date": "2026-08-30",
@@ -2506,6 +2408,11 @@
         {
           "date": "2026-12-04",
           "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 12.65,
           "available": true
         }
       ]
@@ -2991,6 +2898,11 @@
         },
         {
           "date": "2026-12-04",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
           "price": 30.33,
           "available": true
         }
@@ -3484,6 +3396,11 @@
           "date": "2026-12-04",
           "price": 31.35,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 31.35,
+          "available": true
         }
       ]
     },
@@ -3973,6 +3890,11 @@
         },
         {
           "date": "2026-12-04",
+          "price": 37.05,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
           "price": 37.05,
           "available": true
         }
@@ -4466,6 +4388,11 @@
           "date": "2026-12-04",
           "price": 31.99,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 31.99,
+          "available": true
         }
       ]
     },
@@ -4955,6 +4882,11 @@
         },
         {
           "date": "2026-12-04",
+          "price": 44.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
           "price": 44.0,
           "available": true
         }
@@ -5448,6 +5380,11 @@
           "date": "2026-12-04",
           "price": 148.0,
           "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 148.0,
+          "available": true
         }
       ]
     },
@@ -5937,6 +5874,11 @@
         },
         {
           "date": "2026-12-04",
+          "price": 59.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
           "price": 59.99,
           "available": true
         }
@@ -14739,6 +14681,159 @@
         {
           "date": "2026-10-21",
           "price": 59.99,
+          "available": true
+        }
+      ]
+    },
+    {
+      "key": "B0FH2WPGQC",
+      "asin": "B0FH2WPGQC",
+      "title": "Normcore 49mm Coffee Tamper V4.1 Mini, Spring-Loaded with Click Feedback, Compatible with Rok Espresso Makers, Olympia Cremina, La Pavoni lever machines",
+      "url": "",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 49.99,
+      "firstPrice": 39.99,
+      "minPrice": 39.99,
+      "maxPrice": 49.99,
+      "change": 10.0,
+      "changePct": 25.01,
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 39.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 39.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 39.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 39.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 49.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 49.99,
+          "available": true
+        }
+      ]
+    },
+    {
+      "key": "B0FR517Z7K",
+      "asin": "B0FR517Z7K",
+      "title": "Normcore 58mm to 49mm Step-Down Portafilter Basket Kit \u2013 Tapered Interior, 0.28mm Holes \u2013 Fits 58 mm Bottomless Portafilters \u2013 Includes 49mm Dosing Funnel, 0.8mm Puck Screen, 200 Papers",
+      "url": "",
+      "currency": "USD",
+      "available": false,
+      "currentPrice": 39.99,
+      "firstPrice": 39.99,
+      "minPrice": 39.99,
+      "maxPrice": 39.99,
+      "change": null,
+      "changePct": null,
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 39.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": null,
+          "available": false
+        },
+        {
+          "date": "2026-11-30",
+          "price": null,
+          "available": false
+        },
+        {
+          "date": "2026-12-01",
+          "price": null,
+          "available": false
+        },
+        {
+          "date": "2026-12-02",
+          "price": null,
+          "available": false
+        },
+        {
+          "date": "2026-12-03",
+          "price": null,
+          "available": false
+        },
+        {
+          "date": "2026-12-04",
+          "price": null,
+          "available": false
+        }
+      ]
+    },
+    {
+      "key": "B0FVDTNTF8",
+      "asin": "B0FVDTNTF8",
+      "title": "Normcore 58mm to 49mm Step-Down Portafilter Basket Kit, CNC-machined From a Solid Block of 304 Stainless Steel, 0.18mm Holes, Includes Dosing Funnel, 49mm Puck Screen, 200 Papers Filter",
+      "url": "",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 69.99,
+      "firstPrice": 55.99,
+      "minPrice": 55.99,
+      "maxPrice": 69.99,
+      "change": 14.0,
+      "changePct": 25.0,
+      "history": [
+        {
+          "date": "2026-11-28",
+          "price": 55.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 55.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 55.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 55.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 69.99,
           "available": true
         }
       ]
