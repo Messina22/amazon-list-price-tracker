@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T04:27:32Z",
+  "generatedAt": "2026-12-09T01:20:02Z",
   "listUrl": "https://www.amazon.com/hz/wishlist/ls/JLOTK8JNGCCL",
-  "lastDate": "2026-12-08",
+  "lastDate": "2026-12-09",
   "itemCount": 59,
   "availableCount": 55,
   "items": [
@@ -86,6 +86,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 11.99,
           "available": true
         }
@@ -174,6 +179,11 @@
           "date": "2026-12-08",
           "price": 399.95,
           "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 399.95,
+          "available": true
         }
       ]
     },
@@ -258,6 +268,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 75.0,
           "available": true
         }
@@ -354,6 +369,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 119.97,
           "available": true
         }
@@ -455,6 +475,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 26.99,
           "available": true
         }
@@ -586,6 +611,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 69.99,
           "available": true
         }
@@ -814,6 +844,11 @@
           "date": "2026-12-08",
           "price": 25.91,
           "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 25.91,
+          "available": true
         }
       ]
     },
@@ -824,12 +859,12 @@
       "url": "https://www.amazon.com/dp/B0GSGS2TVH/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 120.0,
+      "currentPrice": 112.49,
       "firstPrice": 111.74,
       "minPrice": 97.0,
       "maxPrice": 120.99,
-      "change": 8.26,
-      "changePct": 7.39,
+      "change": 0.75,
+      "changePct": 0.67,
       "history": [
         {
           "date": "2026-10-08",
@@ -1135,6 +1170,11 @@
           "date": "2026-12-08",
           "price": 120.0,
           "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 112.49,
+          "available": true
         }
       ]
     },
@@ -1145,12 +1185,12 @@
       "url": "https://www.amazon.com/dp/B0GTZC19FX/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 659.99,
+      "currentPrice": 559.99,
       "firstPrice": 659.99,
       "minPrice": 527.99,
       "maxPrice": 659.99,
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": -100.0,
+      "changePct": -15.15,
       "history": [
         {
           "date": "2026-09-12",
@@ -1550,6 +1590,11 @@
         {
           "date": "2026-12-08",
           "price": 659.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 559.99,
           "available": true
         }
       ]
@@ -1987,6 +2032,11 @@
           "date": "2026-12-08",
           "price": 18.0,
           "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 18.0,
+          "available": true
         }
       ]
     },
@@ -1997,12 +2047,12 @@
       "url": "https://www.amazon.com/dp/B001RBTSMM/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 12.0,
+      "currentPrice": 12.02,
       "firstPrice": 11.54,
       "minPrice": 11.54,
       "maxPrice": 12.83,
-      "change": 0.46,
-      "changePct": 3.99,
+      "change": 0.48,
+      "changePct": 4.16,
       "history": [
         {
           "date": "2026-08-30",
@@ -2462,6 +2512,11 @@
         {
           "date": "2026-12-08",
           "price": 12.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 12.02,
           "available": true
         }
       ]
@@ -2967,6 +3022,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 29.99,
           "available": true
         }
@@ -3480,6 +3540,11 @@
           "date": "2026-12-08",
           "price": 31.35,
           "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 31.35,
+          "available": true
         }
       ]
     },
@@ -3989,6 +4054,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 37.05,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 37.05,
           "available": true
         }
@@ -4502,6 +4572,11 @@
           "date": "2026-12-08",
           "price": 31.99,
           "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 31.99,
+          "available": true
         }
       ]
     },
@@ -5011,6 +5086,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 44.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 44.0,
           "available": true
         }
@@ -5524,6 +5604,11 @@
           "date": "2026-12-08",
           "price": 148.0,
           "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 148.0,
+          "available": true
         }
       ]
     },
@@ -6033,6 +6118,11 @@
         },
         {
           "date": "2026-12-08",
+          "price": 59.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
           "price": 59.99,
           "available": true
         }
