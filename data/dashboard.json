@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T06:50:14Z",
+  "generatedAt": "2026-12-16T04:25:26Z",
   "listUrl": "https://www.amazon.com/hz/wishlist/ls/JLOTK8JNGCCL",
-  "lastDate": "2026-12-15",
+  "lastDate": "2026-12-16",
   "itemCount": 59,
   "availableCount": 55,
   "items": [
@@ -123,6 +123,11 @@
           "date": "2026-12-15",
           "price": 11.99,
           "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 11.99,
+          "available": true
         }
       ]
     },
@@ -133,12 +138,12 @@
       "url": "https://www.amazon.com/dp/B0D8HVBVS6/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 319.95,
+      "currentPrice": 399.95,
       "firstPrice": 319.95,
       "minPrice": 319.95,
       "maxPrice": 399.95,
-      "change": 0.0,
-      "changePct": 0.0,
+      "change": 80.0,
+      "changePct": 25.0,
       "history": [
         {
           "date": "2026-11-25",
@@ -243,6 +248,11 @@
         {
           "date": "2026-12-15",
           "price": 319.95,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 399.95,
           "available": true
         }
       ]
@@ -363,6 +373,11 @@
         },
         {
           "date": "2026-12-15",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
           "price": 75.0,
           "available": true
         }
@@ -494,6 +509,11 @@
         },
         {
           "date": "2026-12-15",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
           "price": 119.97,
           "available": true
         }
@@ -630,6 +650,11 @@
         },
         {
           "date": "2026-12-15",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
           "price": 26.99,
           "available": true
         }
@@ -798,6 +823,11 @@
           "date": "2026-12-15",
           "price": 69.99,
           "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 69.99,
+          "available": true
         }
       ]
     },
@@ -808,12 +838,12 @@
       "url": "https://www.amazon.com/dp/B09T4YFRJR/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 27.45,
+      "currentPrice": 25.91,
       "firstPrice": 25.91,
       "minPrice": 25.0,
       "maxPrice": 27.45,
-      "change": 1.54,
-      "changePct": 5.94,
+      "change": 0.0,
+      "changePct": 0.0,
       "history": [
         {
           "date": "2026-10-28",
@@ -1058,6 +1088,11 @@
         {
           "date": "2026-12-15",
           "price": 27.45,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 25.91,
           "available": true
         }
       ]
@@ -1413,6 +1448,11 @@
         },
         {
           "date": "2026-12-15",
+          "price": 120.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
           "price": 120.0,
           "available": true
         }
@@ -1864,6 +1904,11 @@
         },
         {
           "date": "2026-12-15",
+          "price": 559.98,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
           "price": 559.98,
           "available": true
         }
@@ -2337,6 +2382,11 @@
           "date": "2026-12-15",
           "price": 18.0,
           "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 18.0,
+          "available": true
         }
       ]
     },
@@ -2347,12 +2397,12 @@
       "url": "https://www.amazon.com/dp/B001RBTSMM/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 11.97,
+      "currentPrice": 12.65,
       "firstPrice": 11.54,
       "minPrice": 11.54,
       "maxPrice": 12.83,
-      "change": 0.43,
-      "changePct": 3.73,
+      "change": 1.11,
+      "changePct": 9.62,
       "history": [
         {
           "date": "2026-08-30",
@@ -2847,6 +2897,11 @@
         {
           "date": "2026-12-15",
           "price": 11.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 12.65,
           "available": true
         }
       ]
@@ -3389,6 +3444,11 @@
           "date": "2026-12-15",
           "price": 29.99,
           "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 29.99,
+          "available": true
         }
       ]
     },
@@ -3399,12 +3459,12 @@
       "url": "https://www.amazon.com/dp/B0DWT9J5L3/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 31.35,
+      "currentPrice": 31.49,
       "firstPrice": 26.95,
       "minPrice": 25.49,
       "maxPrice": 32.99,
-      "change": 4.4,
-      "changePct": 16.33,
+      "change": 4.54,
+      "changePct": 16.85,
       "history": [
         {
           "date": "2026-08-18",
@@ -3934,6 +3994,11 @@
         {
           "date": "2026-12-15",
           "price": 31.35,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 31.49,
           "available": true
         }
       ]
@@ -4479,6 +4544,11 @@
         },
         {
           "date": "2026-12-15",
+          "price": 39.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
           "price": 39.99,
           "available": true
         }
@@ -5027,6 +5097,11 @@
           "date": "2026-12-15",
           "price": 31.99,
           "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 31.99,
+          "available": true
         }
       ]
     },
@@ -5571,6 +5646,11 @@
         },
         {
           "date": "2026-12-15",
+          "price": 44.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
           "price": 44.0,
           "available": true
         }
@@ -6119,6 +6199,11 @@
           "date": "2026-12-15",
           "price": 148.0,
           "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 148.0,
+          "available": true
         }
       ]
     },
@@ -6663,6 +6748,11 @@
         },
         {
           "date": "2026-12-15",
+          "price": 59.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
           "price": 59.99,
           "available": true
         }
