@@ -1,31 +1,10 @@
 {
-  "generatedAt": "2026-12-17T10:09:24Z",
+  "generatedAt": "2026-12-18T09:52:06Z",
   "listUrl": "https://www.amazon.com/hz/wishlist/ls/JLOTK8JNGCCL",
-  "lastDate": "2026-12-17",
+  "lastDate": "2026-12-18",
   "itemCount": 60,
   "availableCount": 56,
   "items": [
-    {
-      "key": "B011VZ8V8A",
-      "asin": "B011VZ8V8A",
-      "title": "HARIO V60 Coffee Pour Over Kit - Includes 02 Ceramic Dripper, Glass Range Server, and 100ct Filters",
-      "url": "https://www.amazon.com/dp/B011VZ8V8A/",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 54.5,
-      "firstPrice": 54.5,
-      "minPrice": 54.5,
-      "maxPrice": 54.5,
-      "change": null,
-      "changePct": null,
-      "history": [
-        {
-          "date": "2026-12-17",
-          "price": 54.5,
-          "available": true
-        }
-      ]
-    },
     {
       "key": "B0FQV64SVK",
       "asin": "B0FQV64SVK",
@@ -152,6 +131,11 @@
         },
         {
           "date": "2026-12-17",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-18",
           "price": 11.99,
           "available": true
         }
@@ -285,277 +269,10 @@
           "date": "2026-12-17",
           "price": 399.95,
           "available": true
-        }
-      ]
-    },
-    {
-      "key": "B0819SY8VP",
-      "asin": "B0819SY8VP",
-      "title": "BWT AQUAlizer Baselight 2.6L Water Filter Jug with 2 Magnesium Filters",
-      "url": "https://www.amazon.com/dp/B0819SY8VP/",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 75.0,
-      "firstPrice": 68.0,
-      "minPrice": 68.0,
-      "maxPrice": 75.04,
-      "change": 7.0,
-      "changePct": 10.29,
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 68.0,
-          "available": true
         },
         {
-          "date": "2026-11-26",
-          "price": 68.0,
-          "available": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 68.0,
-          "available": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 68.0,
-          "available": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 68.0,
-          "available": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 69.89,
-          "available": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 75.04,
-          "available": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 74.96,
-          "available": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 74.96,
-          "available": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 74.95,
-          "available": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 74.96,
-          "available": true
-        },
-        {
-          "date": "2026-12-08",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-09",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-10",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-11",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-12",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-13",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-14",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-15",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-16",
-          "price": 75.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-17",
-          "price": 75.0,
-          "available": true
-        }
-      ]
-    },
-    {
-      "key": "B074KHPS7F",
-      "asin": "B074KHPS7F",
-      "title": "OXO Brew Pour Over Gooseneck Electric Kettle - Stainless Steel | Adjustable Temperature Control, Built-In Timer, Cord Free, Precise Pour, Automatic Shut-Off, Coffee And Tea",
-      "url": "https://www.amazon.com/dp/B074KHPS7F/",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 119.97,
-      "firstPrice": 89.99,
-      "minPrice": 89.99,
-      "maxPrice": 119.97,
-      "change": 29.98,
-      "changePct": 33.31,
-      "history": [
-        {
-          "date": "2026-11-23",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-24",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-25",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 89.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 111.89,
-          "available": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 115.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-08",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-09",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-10",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-11",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-12",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-13",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-14",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-15",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-16",
-          "price": 119.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-17",
-          "price": 119.97,
+          "date": "2026-12-18",
+          "price": 399.95,
           "available": true
         }
       ]
@@ -701,6 +418,11 @@
         },
         {
           "date": "2026-12-17",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-18",
           "price": 26.99,
           "available": true
         }
@@ -877,6 +599,11 @@
         },
         {
           "date": "2026-12-17",
+          "price": 69.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-18",
           "price": 69.99,
           "available": true
         }
@@ -1150,6 +877,11 @@
           "date": "2026-12-17",
           "price": 25.91,
           "available": true
+        },
+        {
+          "date": "2026-12-18",
+          "price": 25.91,
+          "available": true
         }
       ]
     },
@@ -1160,12 +892,12 @@
       "url": "https://www.amazon.com/dp/B0GSGS2TVH/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 125.22,
+      "currentPrice": 117.0,
       "firstPrice": 111.74,
       "minPrice": 97.0,
       "maxPrice": 125.22,
-      "change": 13.48,
-      "changePct": 12.06,
+      "change": 5.26,
+      "changePct": 4.71,
       "history": [
         {
           "date": "2026-10-08",
@@ -1515,6 +1247,11 @@
         {
           "date": "2026-12-17",
           "price": 125.22,
+          "available": true
+        },
+        {
+          "date": "2026-12-18",
+          "price": 117.0,
           "available": true
         }
       ]
@@ -1975,6 +1712,11 @@
         },
         {
           "date": "2026-12-17",
+          "price": 559.98,
+          "available": true
+        },
+        {
+          "date": "2026-12-18",
           "price": 559.98,
           "available": true
         }
@@ -2458,1077 +2200,10 @@
           "date": "2026-12-17",
           "price": 18.0,
           "available": true
-        }
-      ]
-    },
-    {
-      "key": "B001RBTSMM",
-      "asin": "B001RBTSMM",
-      "title": "HARIO V60 Plastic Coffee Dripper, Size 02, Clear | Plastic",
-      "url": "https://www.amazon.com/dp/B001RBTSMM/",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 12.02,
-      "firstPrice": 11.54,
-      "minPrice": 11.54,
-      "maxPrice": 12.83,
-      "change": 0.48,
-      "changePct": 4.16,
-      "history": [
-        {
-          "date": "2026-08-30",
-          "price": 11.54,
-          "available": true
-        },
-        {
-          "date": "2026-09-01",
-          "price": 11.54,
-          "available": true
-        },
-        {
-          "date": "2026-09-02",
-          "price": 12.06,
-          "available": true
-        },
-        {
-          "date": "2026-09-03",
-          "price": 12.24,
-          "available": true
-        },
-        {
-          "date": "2026-09-04",
-          "price": 12.39,
-          "available": true
-        },
-        {
-          "date": "2026-09-05",
-          "price": 12.39,
-          "available": true
-        },
-        {
-          "date": "2026-09-06",
-          "price": 12.83,
-          "available": true
-        },
-        {
-          "date": "2026-09-07",
-          "price": 12.39,
-          "available": true
-        },
-        {
-          "date": "2026-09-08",
-          "price": 12.39,
-          "available": true
-        },
-        {
-          "date": "2026-09-09",
-          "price": 12.39,
-          "available": true
-        },
-        {
-          "date": "2026-09-10",
-          "price": 12.39,
-          "available": true
-        },
-        {
-          "date": "2026-09-11",
-          "price": 12.49,
-          "available": true
-        },
-        {
-          "date": "2026-09-12",
-          "price": 12.34,
-          "available": true
-        },
-        {
-          "date": "2026-09-13",
-          "price": 12.34,
-          "available": true
-        },
-        {
-          "date": "2026-09-15",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-09-19",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-09-20",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-09-21",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-09-22",
-          "price": 11.84,
-          "available": true
-        },
-        {
-          "date": "2026-09-23",
-          "price": 11.84,
-          "available": true
-        },
-        {
-          "date": "2026-09-24",
-          "price": 12.14,
-          "available": true
-        },
-        {
-          "date": "2026-09-25",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-09-26",
-          "price": 12.15,
-          "available": true
-        },
-        {
-          "date": "2026-09-29",
-          "price": 12.15,
-          "available": true
-        },
-        {
-          "date": "2026-09-30",
-          "price": 12.15,
-          "available": true
-        },
-        {
-          "date": "2026-10-01",
-          "price": 12.15,
-          "available": true
-        },
-        {
-          "date": "2026-10-02",
-          "price": 12.16,
-          "available": true
-        },
-        {
-          "date": "2026-10-03",
-          "price": 12.16,
-          "available": true
-        },
-        {
-          "date": "2026-10-05",
-          "price": 12.16,
-          "available": true
-        },
-        {
-          "date": "2026-10-06",
-          "price": 12.16,
-          "available": true
-        },
-        {
-          "date": "2026-10-07",
-          "price": 12.15,
-          "available": true
-        },
-        {
-          "date": "2026-10-08",
-          "price": 12.15,
-          "available": true
-        },
-        {
-          "date": "2026-10-09",
-          "price": 12.15,
-          "available": true
-        },
-        {
-          "date": "2026-10-10",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-11",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-12",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-13",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-14",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-15",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-16",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-17",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-18",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-19",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-20",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-21",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-22",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-23",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-24",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-25",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-10-26",
-          "price": 12.75,
-          "available": true
-        },
-        {
-          "date": "2026-10-28",
-          "price": 12.64,
-          "available": true
-        },
-        {
-          "date": "2026-10-29",
-          "price": 12.64,
-          "available": true
-        },
-        {
-          "date": "2026-10-30",
-          "price": 12.77,
-          "available": true
-        },
-        {
-          "date": "2026-10-31",
-          "price": 12.25,
-          "available": true
-        },
-        {
-          "date": "2026-11-01",
-          "price": 12.77,
-          "available": true
-        },
-        {
-          "date": "2026-11-02",
-          "price": 12.77,
-          "available": true
-        },
-        {
-          "date": "2026-11-03",
-          "price": 12.77,
-          "available": true
-        },
-        {
-          "date": "2026-11-04",
-          "price": 12.8,
-          "available": true
-        },
-        {
-          "date": "2026-11-05",
-          "price": 12.7,
-          "available": true
-        },
-        {
-          "date": "2026-11-06",
-          "price": 12.75,
-          "available": true
-        },
-        {
-          "date": "2026-11-07",
-          "price": 12.75,
-          "available": true
-        },
-        {
-          "date": "2026-11-08",
-          "price": 12.7,
-          "available": true
-        },
-        {
-          "date": "2026-11-09",
-          "price": 12.75,
-          "available": true
-        },
-        {
-          "date": "2026-11-10",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-11",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-12",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-13",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-14",
-          "price": 12.13,
-          "available": true
-        },
-        {
-          "date": "2026-11-15",
-          "price": 12.13,
-          "available": true
-        },
-        {
-          "date": "2026-11-16",
-          "price": 12.13,
-          "available": true
-        },
-        {
-          "date": "2026-11-17",
-          "price": 12.13,
-          "available": true
-        },
-        {
-          "date": "2026-11-18",
-          "price": 12.13,
-          "available": true
-        },
-        {
-          "date": "2026-11-19",
-          "price": 12.13,
-          "available": true
-        },
-        {
-          "date": "2026-11-20",
-          "price": 12.13,
-          "available": true
-        },
-        {
-          "date": "2026-11-21",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-11-22",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-11-23",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-24",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-25",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 12.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-08",
-          "price": 12.0,
-          "available": true
-        },
-        {
-          "date": "2026-12-09",
-          "price": 12.02,
-          "available": true
-        },
-        {
-          "date": "2026-12-10",
-          "price": 11.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-11",
-          "price": 11.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-12",
-          "price": 11.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-13",
-          "price": 11.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-14",
-          "price": 11.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-15",
-          "price": 11.97,
-          "available": true
-        },
-        {
-          "date": "2026-12-16",
-          "price": 12.65,
-          "available": true
-        },
-        {
-          "date": "2026-12-17",
-          "price": 12.02,
-          "available": true
-        }
-      ]
-    },
-    {
-      "key": "B0H6B2D9G6",
-      "asin": "B0H6B2D9G6",
-      "title": "8Bitdo FlipPad Mobile Gaming Controller for iPhone and Android, G Classic | Flip-Style, USB-C Plug and Play, Vertical Mobile Gaming, Pocket-Ready and Case-Friendly, Tactile D-pad and ABXY controls",
-      "url": "https://www.amazon.com/dp/B0H6B2D9G6/",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 29.99,
-      "firstPrice": 29.99,
-      "minPrice": 22.6,
-      "maxPrice": 30.33,
-      "change": 0.0,
-      "changePct": 0.0,
-      "history": [
-        {
-          "date": "2026-08-22",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-08-24",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-08-26",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-08-27",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-08-28",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-08-29",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-08-30",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-01",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-02",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-03",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-04",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-05",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-06",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-07",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-08",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-09",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-10",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-11",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-12",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-13",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-15",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-19",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-20",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-21",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-22",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-23",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-24",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-25",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-26",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-29",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-30",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-10-01",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-10-02",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-10-03",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-10-05",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-10-06",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-10-07",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-08",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-09",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-10",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-11",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-12",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-13",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-14",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-15",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-16",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-17",
-          "price": 26.91,
-          "available": true
-        },
-        {
-          "date": "2026-10-18",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-19",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-20",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-10-21",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-22",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-23",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-24",
-          "price": 22.6,
-          "available": true
-        },
-        {
-          "date": "2026-10-25",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-26",
-          "price": 23.15,
-          "available": true
-        },
-        {
-          "date": "2026-10-28",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-29",
-          "price": 24.88,
-          "available": true
-        },
-        {
-          "date": "2026-10-30",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-10-31",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-01",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-02",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-03",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-04",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-05",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-06",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-07",
-          "price": 23.12,
-          "available": true
-        },
-        {
-          "date": "2026-11-08",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-09",
-          "price": 30.05,
-          "available": true
-        },
-        {
-          "date": "2026-11-10",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-11",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-12",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-13",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-14",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-15",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-16",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-17",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-18",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-19",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-20",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-21",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-22",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-23",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-24",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-25",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-26",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-27",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-28",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-29",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-11-30",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-12-01",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-12-02",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-12-03",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-12-04",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-12-05",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-12-06",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-12-07",
-          "price": 30.33,
-          "available": true
-        },
-        {
-          "date": "2026-12-08",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-09",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-10",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-11",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-12",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-13",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-14",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-15",
-          "price": 29.99,
-          "available": true
-        },
-        {
-          "date": "2026-12-16",
-          "price": 29.99,
-          "available": true
         },
         {
-          "date": "2026-12-17",
-          "price": 29.99,
+          "date": "2026-12-18",
+          "price": 18.0,
           "available": true
         }
       ]
@@ -4084,6 +2759,11 @@
         },
         {
           "date": "2026-12-17",
+          "price": 31.49,
+          "available": true
+        },
+        {
+          "date": "2026-12-18",
           "price": 31.49,
           "available": true
         }
@@ -4642,6 +3322,11 @@
           "date": "2026-12-17",
           "price": 39.99,
           "available": true
+        },
+        {
+          "date": "2026-12-18",
+          "price": 39.99,
+          "available": true
         }
       ]
     },
@@ -5196,6 +3881,11 @@
         },
         {
           "date": "2026-12-17",
+          "price": 31.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-18",
           "price": 31.99,
           "available": true
         }
@@ -5754,6 +4444,11 @@
           "date": "2026-12-17",
           "price": 44.0,
           "available": true
+        },
+        {
+          "date": "2026-12-18",
+          "price": 44.0,
+          "available": true
         }
       ]
     },
@@ -6310,6 +5005,11 @@
           "date": "2026-12-17",
           "price": 148.0,
           "available": true
+        },
+        {
+          "date": "2026-12-18",
+          "price": 148.0,
+          "available": true
         }
       ]
     },
@@ -6864,6 +5564,11 @@
         },
         {
           "date": "2026-12-17",
+          "price": 59.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-18",
           "price": 59.99,
           "available": true
         }
@@ -14464,6 +13169,557 @@
       ]
     },
     {
+      "key": "B0H6B2D9G6",
+      "asin": "B0H6B2D9G6",
+      "title": "8Bitdo FlipPad Mobile Gaming Controller for iPhone and Android, G Classic | Flip-Style, USB-C Plug and Play, Vertical Mobile Gaming, Pocket-Ready and Case-Friendly, Tactile D-pad and ABXY controls",
+      "url": "",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 29.99,
+      "firstPrice": 29.99,
+      "minPrice": 22.6,
+      "maxPrice": 30.33,
+      "change": 0.0,
+      "changePct": 0.0,
+      "history": [
+        {
+          "date": "2026-08-22",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-08-24",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-08-26",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-08-27",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-08-28",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-08-29",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-08-30",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-01",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-02",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-03",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-04",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-05",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-06",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-07",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-08",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-09",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-10",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-11",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-12",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-13",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-15",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-19",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-20",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-21",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-22",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-23",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-24",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-25",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-26",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-29",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-30",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-10-01",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-10-02",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-10-03",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-10-05",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-10-06",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-10-07",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-08",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-09",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-10",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-11",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-12",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-13",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-14",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-15",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-16",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-17",
+          "price": 26.91,
+          "available": true
+        },
+        {
+          "date": "2026-10-18",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-19",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-20",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-10-21",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-22",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-23",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-24",
+          "price": 22.6,
+          "available": true
+        },
+        {
+          "date": "2026-10-25",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-26",
+          "price": 23.15,
+          "available": true
+        },
+        {
+          "date": "2026-10-28",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-29",
+          "price": 24.88,
+          "available": true
+        },
+        {
+          "date": "2026-10-30",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-10-31",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-01",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-02",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-03",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-04",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-05",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-06",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-07",
+          "price": 23.12,
+          "available": true
+        },
+        {
+          "date": "2026-11-08",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-09",
+          "price": 30.05,
+          "available": true
+        },
+        {
+          "date": "2026-11-10",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-11",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-12",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-13",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-14",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-15",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-16",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-17",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-18",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-19",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-20",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-21",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-22",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-23",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-24",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-25",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-06",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-07",
+          "price": 30.33,
+          "available": true
+        },
+        {
+          "date": "2026-12-08",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-10",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-11",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-12",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-13",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-14",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-15",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 29.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-17",
+          "price": 29.99,
+          "available": true
+        }
+      ]
+    },
+    {
       "key": "B09GKTHBPH",
       "asin": "B09GKTHBPH",
       "title": "Sorbus Soda Can Organizer for Fridge & Freezer, Stackable with Lid (2 Pack) | Clear dispenser holds 12 cans for refrigerator and pantry organization; secure lids and BPA-free construction.",
@@ -14755,6 +14011,527 @@
         {
           "date": "2026-10-28",
           "price": 29.99,
+          "available": true
+        }
+      ]
+    },
+    {
+      "key": "B001RBTSMM",
+      "asin": "B001RBTSMM",
+      "title": "HARIO V60 Plastic Coffee Dripper, Size 02, Clear | Plastic",
+      "url": "",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 12.02,
+      "firstPrice": 11.54,
+      "minPrice": 11.54,
+      "maxPrice": 12.83,
+      "change": 0.48,
+      "changePct": 4.16,
+      "history": [
+        {
+          "date": "2026-08-30",
+          "price": 11.54,
+          "available": true
+        },
+        {
+          "date": "2026-09-01",
+          "price": 11.54,
+          "available": true
+        },
+        {
+          "date": "2026-09-02",
+          "price": 12.06,
+          "available": true
+        },
+        {
+          "date": "2026-09-03",
+          "price": 12.24,
+          "available": true
+        },
+        {
+          "date": "2026-09-04",
+          "price": 12.39,
+          "available": true
+        },
+        {
+          "date": "2026-09-05",
+          "price": 12.39,
+          "available": true
+        },
+        {
+          "date": "2026-09-06",
+          "price": 12.83,
+          "available": true
+        },
+        {
+          "date": "2026-09-07",
+          "price": 12.39,
+          "available": true
+        },
+        {
+          "date": "2026-09-08",
+          "price": 12.39,
+          "available": true
+        },
+        {
+          "date": "2026-09-09",
+          "price": 12.39,
+          "available": true
+        },
+        {
+          "date": "2026-09-10",
+          "price": 12.39,
+          "available": true
+        },
+        {
+          "date": "2026-09-11",
+          "price": 12.49,
+          "available": true
+        },
+        {
+          "date": "2026-09-12",
+          "price": 12.34,
+          "available": true
+        },
+        {
+          "date": "2026-09-13",
+          "price": 12.34,
+          "available": true
+        },
+        {
+          "date": "2026-09-15",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-09-19",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-09-20",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-09-21",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-09-22",
+          "price": 11.84,
+          "available": true
+        },
+        {
+          "date": "2026-09-23",
+          "price": 11.84,
+          "available": true
+        },
+        {
+          "date": "2026-09-24",
+          "price": 12.14,
+          "available": true
+        },
+        {
+          "date": "2026-09-25",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-09-26",
+          "price": 12.15,
+          "available": true
+        },
+        {
+          "date": "2026-09-29",
+          "price": 12.15,
+          "available": true
+        },
+        {
+          "date": "2026-09-30",
+          "price": 12.15,
+          "available": true
+        },
+        {
+          "date": "2026-10-01",
+          "price": 12.15,
+          "available": true
+        },
+        {
+          "date": "2026-10-02",
+          "price": 12.16,
+          "available": true
+        },
+        {
+          "date": "2026-10-03",
+          "price": 12.16,
+          "available": true
+        },
+        {
+          "date": "2026-10-05",
+          "price": 12.16,
+          "available": true
+        },
+        {
+          "date": "2026-10-06",
+          "price": 12.16,
+          "available": true
+        },
+        {
+          "date": "2026-10-07",
+          "price": 12.15,
+          "available": true
+        },
+        {
+          "date": "2026-10-08",
+          "price": 12.15,
+          "available": true
+        },
+        {
+          "date": "2026-10-09",
+          "price": 12.15,
+          "available": true
+        },
+        {
+          "date": "2026-10-10",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-11",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-12",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-13",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-14",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-15",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-16",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-17",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-18",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-19",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-20",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-21",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-22",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-23",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-24",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-25",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-10-26",
+          "price": 12.75,
+          "available": true
+        },
+        {
+          "date": "2026-10-28",
+          "price": 12.64,
+          "available": true
+        },
+        {
+          "date": "2026-10-29",
+          "price": 12.64,
+          "available": true
+        },
+        {
+          "date": "2026-10-30",
+          "price": 12.77,
+          "available": true
+        },
+        {
+          "date": "2026-10-31",
+          "price": 12.25,
+          "available": true
+        },
+        {
+          "date": "2026-11-01",
+          "price": 12.77,
+          "available": true
+        },
+        {
+          "date": "2026-11-02",
+          "price": 12.77,
+          "available": true
+        },
+        {
+          "date": "2026-11-03",
+          "price": 12.77,
+          "available": true
+        },
+        {
+          "date": "2026-11-04",
+          "price": 12.8,
+          "available": true
+        },
+        {
+          "date": "2026-11-05",
+          "price": 12.7,
+          "available": true
+        },
+        {
+          "date": "2026-11-06",
+          "price": 12.75,
+          "available": true
+        },
+        {
+          "date": "2026-11-07",
+          "price": 12.75,
+          "available": true
+        },
+        {
+          "date": "2026-11-08",
+          "price": 12.7,
+          "available": true
+        },
+        {
+          "date": "2026-11-09",
+          "price": 12.75,
+          "available": true
+        },
+        {
+          "date": "2026-11-10",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-11",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-12",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-13",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-14",
+          "price": 12.13,
+          "available": true
+        },
+        {
+          "date": "2026-11-15",
+          "price": 12.13,
+          "available": true
+        },
+        {
+          "date": "2026-11-16",
+          "price": 12.13,
+          "available": true
+        },
+        {
+          "date": "2026-11-17",
+          "price": 12.13,
+          "available": true
+        },
+        {
+          "date": "2026-11-18",
+          "price": 12.13,
+          "available": true
+        },
+        {
+          "date": "2026-11-19",
+          "price": 12.13,
+          "available": true
+        },
+        {
+          "date": "2026-11-20",
+          "price": 12.13,
+          "available": true
+        },
+        {
+          "date": "2026-11-21",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-11-22",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-11-23",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-24",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-25",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-12-06",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-12-07",
+          "price": 12.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-08",
+          "price": 12.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 12.02,
+          "available": true
+        },
+        {
+          "date": "2026-12-10",
+          "price": 11.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-11",
+          "price": 11.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-13",
+          "price": 11.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-14",
+          "price": 11.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-15",
+          "price": 11.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 12.65,
+          "available": true
+        },
+        {
+          "date": "2026-12-17",
+          "price": 12.02,
           "available": true
         }
       ]
@@ -15792,6 +15569,278 @@
       ]
     },
     {
+      "key": "B074KHPS7F",
+      "asin": "B074KHPS7F",
+      "title": "OXO Brew Pour Over Gooseneck Electric Kettle - Stainless Steel | Adjustable Temperature Control, Built-In Timer, Cord Free, Precise Pour, Automatic Shut-Off, Coffee And Tea",
+      "url": "",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 119.97,
+      "firstPrice": 89.99,
+      "minPrice": 89.99,
+      "maxPrice": 119.97,
+      "change": 29.98,
+      "changePct": 33.31,
+      "history": [
+        {
+          "date": "2026-11-23",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-24",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-25",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 89.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 111.89,
+          "available": true
+        },
+        {
+          "date": "2026-12-06",
+          "price": 115.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-07",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-08",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-10",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-11",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-12",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-13",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-14",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-15",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 119.97,
+          "available": true
+        },
+        {
+          "date": "2026-12-17",
+          "price": 119.97,
+          "available": true
+        }
+      ]
+    },
+    {
+      "key": "B0819SY8VP",
+      "asin": "B0819SY8VP",
+      "title": "BWT AQUAlizer Baselight 2.6L Water Filter Jug with 2 Magnesium Filters",
+      "url": "",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 75.0,
+      "firstPrice": 68.0,
+      "minPrice": 68.0,
+      "maxPrice": 75.04,
+      "change": 7.0,
+      "changePct": 10.29,
+      "history": [
+        {
+          "date": "2026-11-25",
+          "price": 68.0,
+          "available": true
+        },
+        {
+          "date": "2026-11-26",
+          "price": 68.0,
+          "available": true
+        },
+        {
+          "date": "2026-11-27",
+          "price": 68.0,
+          "available": true
+        },
+        {
+          "date": "2026-11-28",
+          "price": 68.0,
+          "available": true
+        },
+        {
+          "date": "2026-11-29",
+          "price": 68.0,
+          "available": true
+        },
+        {
+          "date": "2026-11-30",
+          "price": 69.89,
+          "available": true
+        },
+        {
+          "date": "2026-12-01",
+          "price": 75.04,
+          "available": true
+        },
+        {
+          "date": "2026-12-02",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-03",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-04",
+          "price": 74.96,
+          "available": true
+        },
+        {
+          "date": "2026-12-05",
+          "price": 74.96,
+          "available": true
+        },
+        {
+          "date": "2026-12-06",
+          "price": 74.95,
+          "available": true
+        },
+        {
+          "date": "2026-12-07",
+          "price": 74.96,
+          "available": true
+        },
+        {
+          "date": "2026-12-08",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-09",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-10",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-11",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-12",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-13",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-14",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-15",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-16",
+          "price": 75.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-17",
+          "price": 75.0,
+          "available": true
+        }
+      ]
+    },
+    {
       "key": "B0FH2WPGQC",
       "asin": "B0FH2WPGQC",
       "title": "Normcore 49mm Coffee Tamper V4.1 Mini, Spring-Loaded with Click Feedback, Compatible with Rok Espresso Makers, Olympia Cremina, La Pavoni lever machines",
@@ -15961,6 +16010,27 @@
         {
           "date": "2026-11-28",
           "price": 15.19,
+          "available": true
+        }
+      ]
+    },
+    {
+      "key": "B011VZ8V8A",
+      "asin": "B011VZ8V8A",
+      "title": "HARIO V60 Coffee Pour Over Kit - Includes 02 Ceramic Dripper, Glass Range Server, and 100ct Filters",
+      "url": "",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 54.5,
+      "firstPrice": 54.5,
+      "minPrice": 54.5,
+      "maxPrice": 54.5,
+      "change": null,
+      "changePct": null,
+      "history": [
+        {
+          "date": "2026-12-17",
+          "price": 54.5,
           "available": true
         }
       ]
