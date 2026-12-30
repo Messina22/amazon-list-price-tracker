@@ -1,10 +1,321 @@
 {
-  "generatedAt": "2026-12-29T00:13:36Z",
+  "generatedAt": "2026-12-30T10:57:28Z",
   "listUrl": "https://www.amazon.com/hz/wishlist/ls/JLOTK8JNGCCL",
-  "lastDate": "2026-12-29",
+  "lastDate": "2026-12-30",
   "itemCount": 60,
   "availableCount": 56,
   "items": [
+    {
+      "key": "B0BF7DXLBF",
+      "asin": "B0BF7DXLBF",
+      "title": "Fellow Stagg EKG Pro Gooseneck Electric Kettle, Brew Timer, 0.9 Liter | Temperature Control, Color LCD, Temp Hold, Stainless Steel Tea Kettle, for Pour-Over Coffee & Tea, Quick Heating, Matte Black",
+      "url": "https://www.amazon.com/dp/B0BF7DXLBF/",
+      "currency": "USD",
+      "available": true,
+      "currentPrice": 179.95,
+      "firstPrice": 179.95,
+      "minPrice": 152.95,
+      "maxPrice": 179.95,
+      "change": 0.0,
+      "changePct": 0.0,
+      "history": [
+        {
+          "date": "2026-08-18",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-08-22",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-08-24",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-08-26",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-08-27",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-08-28",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-08-29",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-08-30",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-01",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-02",
+          "price": 152.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-03",
+          "price": 152.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-04",
+          "price": 152.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-05",
+          "price": 152.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-06",
+          "price": 152.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-07",
+          "price": 152.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-08",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-09",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-10",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-11",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-12",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-13",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-15",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-19",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-20",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-21",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-22",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-23",
+          "price": 159.99,
+          "available": true
+        },
+        {
+          "date": "2026-09-24",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-25",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-26",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-29",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-09-30",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-01",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-02",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-03",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-05",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-06",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-07",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-08",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-09",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-10",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-11",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-12",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-13",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-14",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-15",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-16",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-17",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-18",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-19",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-20",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-21",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-22",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-23",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-24",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-25",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-26",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-10-28",
+          "price": 179.95,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
+          "price": 179.95,
+          "available": true
+        }
+      ]
+    },
     {
       "key": "B0FQV64SVK",
       "asin": "B0FQV64SVK",
@@ -191,6 +502,11 @@
         },
         {
           "date": "2026-12-29",
+          "price": 11.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
           "price": 11.99,
           "available": true
         }
@@ -382,6 +698,11 @@
         },
         {
           "date": "2026-12-29",
+          "price": 399.95,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
           "price": 399.95,
           "available": true
         }
@@ -588,6 +909,11 @@
         },
         {
           "date": "2026-12-29",
+          "price": 26.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
           "price": 26.99,
           "available": true
         }
@@ -826,6 +1152,11 @@
           "date": "2026-12-29",
           "price": 69.99,
           "available": true
+        },
+        {
+          "date": "2026-12-30",
+          "price": 69.99,
+          "available": true
         }
       ]
     },
@@ -836,12 +1167,12 @@
       "url": "https://www.amazon.com/dp/B0GSGS2TVH/",
       "currency": "USD",
       "available": true,
-      "currentPrice": 117.0,
+      "currentPrice": 119.24,
       "firstPrice": 111.74,
       "minPrice": 97.0,
       "maxPrice": 135.25,
-      "change": 5.26,
-      "changePct": 4.71,
+      "change": 7.5,
+      "changePct": 6.71,
       "history": [
         {
           "date": "2026-10-08",
@@ -1251,6 +1582,11 @@
         {
           "date": "2026-12-29",
           "price": 117.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
+          "price": 119.24,
           "available": true
         }
       ]
@@ -1771,6 +2107,11 @@
         },
         {
           "date": "2026-12-29",
+          "price": 659.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
           "price": 659.99,
           "available": true
         }
@@ -2312,6 +2653,11 @@
         },
         {
           "date": "2026-12-29",
+          "price": 18.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
           "price": 18.0,
           "available": true
         }
@@ -2930,6 +3276,11 @@
           "date": "2026-12-29",
           "price": 31.49,
           "available": true
+        },
+        {
+          "date": "2026-12-30",
+          "price": 31.49,
+          "available": true
         }
       ]
     },
@@ -3544,6 +3895,11 @@
         },
         {
           "date": "2026-12-29",
+          "price": 37.05,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
           "price": 37.05,
           "available": true
         }
@@ -4162,6 +4518,11 @@
           "date": "2026-12-29",
           "price": 31.99,
           "available": true
+        },
+        {
+          "date": "2026-12-30",
+          "price": 31.99,
+          "available": true
         }
       ]
     },
@@ -4776,6 +5137,11 @@
         },
         {
           "date": "2026-12-29",
+          "price": 44.0,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
           "price": 44.0,
           "available": true
         }
@@ -5394,6 +5760,11 @@
           "date": "2026-12-29",
           "price": 160.0,
           "available": true
+        },
+        {
+          "date": "2026-12-30",
+          "price": 160.0,
+          "available": true
         }
       ]
     },
@@ -6008,6 +6379,11 @@
         },
         {
           "date": "2026-12-29",
+          "price": 59.99,
+          "available": true
+        },
+        {
+          "date": "2026-12-30",
           "price": 59.99,
           "available": true
         }
@@ -9204,312 +9580,6 @@
         {
           "date": "2026-10-28",
           "price": 50.0,
-          "available": true
-        }
-      ]
-    },
-    {
-      "key": "B0BF7DXLBF",
-      "asin": "B0BF7DXLBF",
-      "title": "Fellow Stagg EKG Pro Gooseneck Electric Kettle, Brew Timer, 0.9 Liter | Temperature Control, Color LCD, Temp Hold, Stainless Steel Tea Kettle, for Pour-Over Coffee & Tea, Quick Heating, Matte Black",
-      "url": "",
-      "currency": "USD",
-      "available": true,
-      "currentPrice": 179.95,
-      "firstPrice": 179.95,
-      "minPrice": 152.95,
-      "maxPrice": 179.95,
-      "change": 0.0,
-      "changePct": 0.0,
-      "history": [
-        {
-          "date": "2026-08-18",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-08-22",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-08-24",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-08-26",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-08-27",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-08-28",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-08-29",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-08-30",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-01",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-02",
-          "price": 152.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-03",
-          "price": 152.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-04",
-          "price": 152.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-05",
-          "price": 152.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-06",
-          "price": 152.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-07",
-          "price": 152.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-08",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-09",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-10",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-11",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-12",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-13",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-15",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-19",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-20",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-21",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-22",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-23",
-          "price": 159.99,
-          "available": true
-        },
-        {
-          "date": "2026-09-24",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-25",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-26",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-29",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-09-30",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-01",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-02",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-03",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-05",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-06",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-07",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-08",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-09",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-10",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-11",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-12",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-13",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-14",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-15",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-16",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-17",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-18",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-19",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-20",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-21",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-22",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-23",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-24",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-25",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-26",
-          "price": 179.95,
-          "available": true
-        },
-        {
-          "date": "2026-10-28",
-          "price": 179.95,
           "available": true
         }
       ]
